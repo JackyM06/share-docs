@@ -19,8 +19,22 @@ const asset = (name: string) => `/assets/jingyitong/${name}`;
 
 const officialLaunch =
   "https://wjw.beijing.gov.cn/xwzx_20031/wnxw/201912/t20191214_1173903.html";
+const official114Selection =
+  "https://wjw.beijing.gov.cn/xwzx_20031/wnxw/201912/t20191214_1174492.html";
+const official2016 =
+  "https://wjw.beijing.gov.cn/xwzx_20031/wnxw/201912/t20191214_1171287.html";
+const bankReport2015 =
+  "https://static.cninfo.com.cn/finalpage/2015-08-26/1201495218.PDF";
+const bankReport2016 =
+  "https://static.cninfo.com.cn/finalpage/2017-04-26/1203390254.PDF";
 const bankReport2019 =
-  "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2020/2020-4/2020-04-28/6156748.PDF";
+  "https://static.cninfo.com.cn/finalpage/2020-04-28/1207648514.PDF";
+const bankReport2020 =
+  "https://static.cninfo.com.cn/finalpage/2021-04-30/1209879624.PDF";
+const capitalInfo2011 =
+  "https://www.hkexnews.hk/listedco/listconews/sehk/2012/0426/ltn201204261081.pdf";
+const capitalInfo2018 =
+  "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0429/ltn20190429515_c.pdf";
 const healthCommission2022 =
   "https://wjw.beijing.gov.cn/xwzx_20031/wnxw/202204/t20220419_2680571.html";
 const medicalAccount2022 =
@@ -31,6 +45,19 @@ const platform114 =
   "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202304/t20230413_3031431.html";
 const medicalFund2001 =
   "https://m.cpic.com.cn/c/2021-05-31/1813224.shtml";
+const budget114 =
+  "https://czj.beijing.gov.cn/zwxx/czyw/201912/t20191209_971200.html";
+const budget114Report =
+  "https://news.ifeng.com/a/20160304/47683946_0.shtml";
+const hospitalMiniProgram =
+  "https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202012/t20201204_2157296.html";
+const outpatientRules =
+  "https://www.beijing.gov.cn/zhengce/zhengcefagui/202301/t20230131_2909194.html";
+const zhihuFunding = "https://zhuanlan.zhihu.com/p/501948876";
+const zhihuBank = "https://zhuanlan.zhihu.com/p/503275891";
+const zhihuHospital = "https://zhuanlan.zhihu.com/p/619009460";
+const nbdInvestigation = "https://www.nbd.com.cn/rss/toutiao/articles/2228631.html";
+const stcnInvestigation = "https://stcn.com/article/detail/565998.html";
 
 function Arrow() {
   return <span className="flow-arrow" aria-hidden="true">→</span>;
@@ -65,14 +92,9 @@ const slides: Slide[] = [
     label: "封面",
     sources: [{ title: "现场照片：用户提供素材" }],
     content: (
-      <div className="cover-grid">
+      <div className="cover-grid cover-minimal">
         <div className="cover-copy">
-          <p className="eyebrow">团队内部周例分享</p>
-          <p className="cover-prefix">你还记得曾经的</p>
           <h1>京医通</h1>
-          <p className="cover-suffix">吗？</p>
-          <div className="cover-rule" />
-          <p className="cover-kicker">从医院里还在运行的机器说起</p>
         </div>
         <div className="cover-photo image-shell">
           <SlideImage
@@ -86,8 +108,32 @@ const slides: Slide[] = [
     ),
   },
   {
+    id: "personal-opening",
+    section: "我的经历",
+    label: "入口悄悄变了",
+    sources: [{ title: "现场照片：用户提供素材" }],
+    content: (
+      <div className="personal-opening">
+        <SlideImage
+          src={asset("kiosks-current.jpg")}
+          alt="医院内的京医通自助终端"
+          className="personal-photo"
+        />
+        <div className="personal-shade" />
+        <div className="personal-copy">
+          <p className="eyebrow eyebrow-light">2021 年以后</p>
+          <h2>我不是一个<br />经常去医院的人</h2>
+          <p>办了北京社保卡之后，我只是偶尔看病，却刚好经历了挂号入口的变化。</p>
+          <div className="personal-route" aria-label="我经历的挂号入口变化">
+            <span>京医通</span><Arrow /><span>医院小程序</span><Arrow /><span>114</span>
+          </div>
+        </div>
+      </div>
+    ),
+  },
+  {
     id: "still-here",
-    section: "现场谜题",
+    section: "一个疑问",
     label: "机器为什么还在",
     sources: [{ title: "现场照片：用户提供素材" }],
     content: (
@@ -99,9 +145,9 @@ const slides: Slide[] = [
         />
         <div className="photo-shade" />
         <div className="question-copy">
-          <p className="eyebrow eyebrow-light">今天 · 北京某医院</p>
-          <h2>京医通不是已经没了吗？</h2>
-          <p>为什么这些机器还在？</p>
+          <p className="eyebrow eyebrow-light">直到我再次看到这些机器</p>
+          <h2>京医通不是已经关停了吗？</h2>
+          <p>为什么医院里还有这么多京医通设备？</p>
         </div>
       </div>
     ),
@@ -555,6 +601,489 @@ const slides: Slide[] = [
   },
 ];
 
+const storySlides: Slide[] = [
+  {
+    id: "cover",
+    section: "开场",
+    label: "京医通",
+    sources: [{ title: "现场照片：用户提供素材" }],
+    content: (
+      <div className="cover-grid cover-minimal">
+        <div className="cover-copy"><h1>京医通</h1></div>
+        <div className="cover-photo image-shell">
+          <SlideImage src={asset("kiosks-current.jpg")} alt="医院内排列的京医通终端" position="54% center" />
+          <span className="photo-index">01</span>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "personal-opening",
+    section: "我的经历",
+    label: "入口悄悄变了",
+    sources: [{ title: "现场照片：用户提供素材" }],
+    content: (
+      <div className="personal-opening">
+        <SlideImage src={asset("kiosks-current.jpg")} alt="医院内的京医通自助终端" className="personal-photo" />
+        <div className="personal-shade" />
+        <div className="personal-copy">
+          <p className="eyebrow eyebrow-light">2021 年以后</p>
+          <h2>我不是一个<br />经常去医院的人</h2>
+          <p>办了北京社保卡之后，我只是偶尔看病，却刚好经历了挂号入口的变化。</p>
+          <div className="personal-route" aria-label="我经历的挂号入口变化">
+            <span>京医通</span><Arrow /><span>医院小程序</span><Arrow /><span>114</span>
+          </div>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "still-here",
+    section: "一个疑问",
+    label: "机器为什么还在",
+    sources: [{ title: "现场照片：用户提供素材" }],
+    content: (
+      <div className="full-photo-question">
+        <SlideImage src={asset("kiosks-current.jpg")} alt="仍摆放在医院内的京医通自助终端" className="full-bleed" />
+        <div className="photo-shade" />
+        <div className="question-copy">
+          <p className="eyebrow eyebrow-light">直到我再次看到这些机器</p>
+          <h2>京医通不是已经关停了吗？</h2>
+          <p>为什么医院里还有这么多京医通设备？</p>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "not-the-same-layer",
+    section: "第一层答案",
+    label: "关停的是哪一层",
+    sources: [
+      { title: "2023 年京医通线上预约挂号下线信息", url: offline2023 },
+      { title: "设备照片：用户提供素材" },
+    ],
+    content: (
+      <div className="slide-pad">
+        <header className="slide-header"><p className="eyebrow">2023.04.24</p><h2>停止的是线上预约，不是整套京医通</h2></header>
+        <div className="evidence-split">
+          <figure className="notice-card">
+            <SlideImage src={asset("offline-notice-2023.png")} alt="京医通线上预约挂号服务停止通知" />
+            <figcaption>公众号中的预约服务正式下线</figcaption>
+          </figure>
+          <div className="evidence-divider" aria-hidden="true"><span>但</span></div>
+          <figure className="kiosk-detail image-shell">
+            <SlideImage src={asset("kiosk-card-selection.png")} alt="自助机仍显示社保卡与京医通卡入口" position="center 21%" />
+            <figcaption>实体卡、机器和院内接口仍在</figcaption>
+          </figure>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "two-systems",
+    section: "从头理解",
+    label: "114 与京医通",
+    sources: [
+      { title: "北京市卫生部门：114 平台遴选说明", url: official114Selection },
+      { title: "北京市医院管理局：京医通启动资料", url: officialLaunch },
+    ],
+    content: (
+      <div className="slide-pad dual-system-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">我最初理解错了</p><h2>114 和京医通，一开始不是同类产品</h2></header>
+        <div className="dual-system-grid">
+          <section className="system-card system-114">
+            <time>2011</time><strong>114</strong><p>把不同医院的号源放到一个入口</p>
+            <div className="system-question">去哪里看？</div>
+          </section>
+          <div className="system-plus">+</div>
+          <section className="system-card system-jyt">
+            <time>2012</time><strong>京医通</strong><p>让非北京医保患者跨院建卡与支付</p>
+            <div className="system-question">到了医院怎么办？</div>
+          </section>
+        </div>
+        <p className="dual-conclusion">一次就医，原本可以先用 114 找号，再用京医通完成院内流程。</p>
+      </div>
+    ),
+  },
+  {
+    id: "card-2012",
+    section: "第一套京医通",
+    label: "它最早是一张卡",
+    sources: [
+      { title: "北京市医院管理局：京医通启动资料", url: officialLaunch },
+      { title: "历史排队与实体卡照片：用户提供素材" },
+    ],
+    content: (
+      <div className="card-history-grid">
+        <figure className="card-history-photo image-shell"><SlideImage src={asset("hospital-queue.jpg")} alt="医院窗口前排队的患者" /></figure>
+        <div className="card-history-copy">
+          <p className="eyebrow">2012 · 北京友谊医院</p>
+          <h2>京医通最早是一张卡</h2>
+          <div className="journey-line"><span>建卡</span><Arrow /><span>挂号</span><Arrow /><span>缴费</span><Arrow /><span>检查</span></div>
+          <p className="body-large">主要面向非北京医保和外地患者，让一张实名卡在不同市属医院使用。</p>
+          <div className="card-fact"><b>约 40%</b><span>当时市属医院门诊患者可能从中受益</span></div>
+        </div>
+        <figure className="floating-card image-shell"><SlideImage src={asset("jingyitong-card.jpg")} alt="京医通实体卡" /></figure>
+      </div>
+    ),
+  },
+  {
+    id: "bank-prehistory",
+    section: "为什么是银行",
+    label: "更早的医保关系",
+    sources: [
+      { title: "2001 年医疗保险基金银行账户通知转载", url: medicalFund2001 },
+      { title: "北京银行 2020 年社会责任报告", url: bankReport2020 },
+      { title: "医保专用存折照片：用户提供素材" },
+    ],
+    content: (
+      <div className="bank-grid">
+        <div className="bank-copy">
+          <p className="eyebrow">把时间再往前推十年</p>
+          <h2>北京银行早已在医保体系里</h2>
+          <p className="body-large">2001 年起，北京市商业银行被委托承担医保基金结算和存储。医保存折、社保卡和医院实时结算，已经把银行、患者与医院连接在一起。</p>
+          <p className="inference-note">京医通更像这条医疗金融基础设施向非医保患者的一次外延。</p>
+        </div>
+        <div className="bank-visual">
+          <div className="value-ring ring-top">医保基金</div><div className="value-ring ring-right">医院结算</div>
+          <div className="value-ring ring-bottom">居民账户</div><div className="value-ring ring-left">社保卡</div>
+          <figure className="passbook image-shell"><SlideImage src={asset("medical-passbook.jpg")} alt="北京银行医保专用存折" /></figure>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "first-generation",
+    section: "第一套京医通",
+    label: "一张卡怎样落进医院",
+    sources: [
+      { title: "首都信息 2011 年年报", url: capitalInfo2011 },
+      { title: "北京市医院管理局：京医通启动资料", url: officialLaunch },
+    ],
+    content: (
+      <div className="slide-pad generation-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2012 · 线下系统</p><h2>一张卡落进医院，需要四方一起改</h2></header>
+        <div className="generation-flow">
+          <article><span>医疗管理部门</span><p>组织市属医院<br />推动流程统一</p></article><Arrow />
+          <article><span>北京银行</span><p>项目与金融支持<br />账户和结算</p></article><Arrow />
+          <article><span>首都信息</span><p>卡系统、后台<br />医院接口</p></article><Arrow />
+          <article><span>医院</span><p>HIS、收费、药房<br />设备与现场人员</p></article>
+        </div>
+        <div className="generation-note"><strong>这里还没有怡合春天。</strong><span>最初的技术服务商是首都信息；线上运营方要到 2015 年才进入。</span></div>
+      </div>
+    ),
+  },
+  {
+    id: "second-generation",
+    section: "第二套京医通",
+    label: "2015 年进入微信",
+    sources: [
+      { title: "北京银行 2015 年半年度报告", url: bankReport2015 },
+      { title: "企业公开材料：怡合春天与京医通智慧医疗项目", url: "https://pdf.dfcfw.com/pdf/H2_AN201601290013320223_1.pdf" },
+      { title: "知乎调查：京医通停运的背后，北京银行的算盘", url: zhihuBank },
+    ],
+    content: (
+      <div className="slide-pad web-era-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2015 · 进入微信</p><h2>我熟悉的那个京医通，这时才出现</h2></header>
+        <div className="web-era-grid">
+          <div className="phone-product"><span>微信公众号</span><strong>申领 / 绑定</strong><strong>预约 / 支付</strong><strong>提醒 / 查询</strong></div>
+          <div className="web-era-actors">
+            <article><b>腾讯</b><span>微信与支付能力</span></article>
+            <article><b>怡合春天</b><span>线上产品与运营</span></article>
+            <article><b>北京银行</b><span>项目、结算与资金支持</span></article>
+          </div>
+        </div>
+        <p className="person-note"><b>马骏</b>是怡合春天法定代表人。关于他如何牵线各方，主要来自匿名项目参与者和当事人口述，不是公开合同事实。</p>
+      </div>
+    ),
+  },
+  {
+    id: "hospital-work",
+    section: "成为公共入口",
+    label: "医院实际做了什么",
+    sources: [
+      { title: "北京市医院管理局：2016 年非急诊全面预约", url: official2016 },
+      { title: "知乎《亲历京医通》：仅作场景线索", url: zhihuHospital },
+    ],
+    content: (
+      <div className="slide-pad hospital-work-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2016 · 非急诊全面预约</p><h2>统一入口的背后，是许多不统一的医院</h2></header>
+        <div className="hospital-work-grid">
+          <div className="hospital-core">医院</div>
+          <div className="work-chip chip-one">开放排班与号源</div><div className="work-chip chip-two">改造 HIS 接口</div>
+          <div className="work-chip chip-three">处理停诊与退号</div><div className="work-chip chip-four">支付、退款与对账</div>
+          <div className="work-chip chip-five">部署设备与人员</div><div className="work-chip chip-six">保障现场秩序</div>
+        </div>
+        <p className="scene-caveat">《亲历京医通》提供了医院工作人员视角，但页面标注“包含虚构创作”，这里只用于理解现场张力。</p>
+      </div>
+    ),
+  },
+  {
+    id: "success",
+    section: "规模高点",
+    label: "它确实成功过",
+    sources: [
+      { title: "北京银行 2016 年年报", url: bankReport2016 },
+      { title: "北京银行 2019 年社会责任报告", url: bankReport2019 },
+      { title: "西苑医院上线照片：用户提供素材" },
+    ],
+    content: (
+      <div className="slide-pad success-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2019 · 规模高点</p><h2>京医通的问题，从来不是没人用</h2></header>
+        <div className="metrics-layout">
+          <div className="metrics">
+            <div className="metric metric-primary"><strong>1,690<span>万</span></strong><p>累计发卡</p></div>
+            <div className="metric"><strong>27<span>家</span></strong><p>三甲医院</p></div>
+            <div className="metric"><strong>35<span>个</span></strong><p>院部</p></div>
+          </div>
+          <figure className="launch-photo image-shell"><SlideImage src={asset("launch-xiyuan-2013.jpg")} alt="西苑医院京医通项目上线" /><figcaption>从一张卡，扩展为跨医院入口</figcaption></figure>
+        </div>
+        <p className="source-line">北京银行《2019 年社会责任报告》</p>
+      </div>
+    ),
+  },
+  {
+    id: "business-loop",
+    section: "早期的账",
+    label: "北京银行为什么愿意投入",
+    sources: [
+      { title: "北京银行 2020 年社会责任报告", url: bankReport2020 },
+      { title: "八点健闻：京医通商业模式调查", url: "https://www.tmtpost.com/6084540.html" },
+    ],
+    content: (
+      <div className="slide-pad business-loop-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">早期的银医合作</p><h2>银行投入的回报，不只来自挂号</h2></header>
+        <div className="business-loop">
+          <article><b>银行投入</b><span>系统 · 卡片 · 设备</span></article><Arrow />
+          <article><b>医院使用</b><span>结算 · 支付 · 便民服务</span></article><Arrow />
+          <article><b>患者进入</b><span>预存 · 缴费 · 长期账户</span></article><Arrow />
+          <article className="loop-return"><b>综合价值</b><span>医院关系 · 资金沉淀 · 客户入口</span></article>
+        </div>
+        <p className="inference-banner">这是结合银行业务与媒体采访得到的商业解释，不是北京银行公开披露的内部决策。</p>
+      </div>
+    ),
+  },
+  {
+    id: "erosion",
+    section: "环境变化",
+    label: "原来的回报变薄了",
+    sources: [
+      { title: "北京市医保局：2022 年个人账户热点问题", url: medicalAccount2022 },
+      { title: "八点健闻：银医合作模式调查", url: "https://www.tmtpost.com/6084540.html" },
+    ],
+    content: (
+      <div className="slide-pad erosion-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2015 年以后</p><h2>入口价值被分流，维护成本却留了下来</h2></header>
+        <div className="worlds">
+          <section className="old-world"><span className="world-label">早期</span><div className="old-path"><span>患者</span><Arrow /><span>京医通</span><Arrow /><span>医院</span></div><p>入口集中，结算与账户价值相对清晰</p></section>
+          <section className="new-world"><span className="world-label">后来</span><div className="channel-cloud"><span>微信支付</span><span>支付宝</span><span>医保电子凭证</span><span>114</span><span>医院平台</span><span>其他银行</span></div><p>入口、支付与医院关系被持续分流</p></section>
+        </div>
+        <div className="cost-rail"><span>医院接口</span><span>客服</span><span>安全</span><span>政策适配</span><span>7×24 运维</span><strong>成本没有同步减少</strong></div>
+      </div>
+    ),
+  },
+  {
+    id: "three-yuan",
+    section: "114 的三元钱",
+    label: "免费服务由谁支付",
+    sources: [
+      { title: "2016 年 114 运行补助预算报道", url: budget114Report },
+      { title: "北京市财政局：统一预约挂号平台运行预算", url: budget114 },
+    ],
+    content: (
+      <div className="slide-pad payment-compare-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">同样对患者免费</p><h2>114 的一次成功预约，有人支付三元</h2></header>
+        <div className="payment-compare">
+          <section className="payment-card paid"><span className="payment-name">114</span><strong>3 元</strong><p>当时政府购买一次成功预约服务的价格</p><div className="payer">财政购买服务 → 北京联通运营</div></section>
+          <section className="payment-card unclear"><span className="payment-name">京医通</span><strong>？</strong><p>承担大量免费预约，却没有公开的同类按量采购</p><div className="payer">北京银行出资框架 → 怡合春天运营</div></section>
+        </div>
+        <p className="payment-note">这 3 元不是患者额外支付的挂号费，而是公共服务的购买价格。</p>
+      </div>
+    ),
+  },
+  {
+    id: "subsidy-attempt",
+    section: "想拿到三元钱",
+    label: "一次反事实估算",
+    sources: [
+      { title: "知乎调查：谁能想到，京医通靠一人苦撑 7 年", url: zhihuFunding },
+      { title: "知乎调查：京医通停运背后的算盘", url: zhihuBank },
+    ],
+    content: (
+      <div className="slide-pad subsidy-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">媒体与运营方口径</p><h2>如果按 114 的标准，京医通能拿到多少？</h2></header>
+        <div className="subsidy-equation"><span>约 3,500 万次预约 / 年</span><b>×</b><span>3 元 / 次</span><b>=</b><strong>约 1.05 亿元</strong></div>
+        <div className="subsidy-truths">
+          <article><b>它是什么</b><p>用于理解付费缺口的反事实估算</p></article>
+          <article><b>它不是什么</b><p>不是政府承诺，也不是已经确认的欠款</p></article>
+          <article><b>为什么没落地</b><p>采购主体、平台产权、数据与硬件归属都更复杂</p></article>
+        </div>
+        <p className="subsidy-footer">即便拿到这笔收入，是否必然盈利也无法确认；完整成本没有公开。</p>
+      </div>
+    ),
+  },
+  {
+    id: "seven-years",
+    section: "七年怎样维持",
+    label: "临时资金与长期缺口",
+    sources: [
+      { title: "首都信息 2018 年年报", url: capitalInfo2018 },
+      { title: "每日经济新闻：怡合春天增资纠纷", url: nbdInvestigation },
+      { title: "证券时报：京医通停运风波调查", url: stcnInvestigation },
+      { title: "知乎相关调查", url: zhihuFunding },
+    ],
+    content: (
+      <div className="slide-pad survival-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2015—2022</p><h2>长期付费没有落实，系统却又运行了七年</h2></header>
+        <div className="survival-track">
+          <article><time>2015</time><b>约 500 万</b><p>媒体称北京银行提供过渡资金<br /><small>未见公开合同</small></p></article>
+          <article><time>2015</time><b>1,530 万</b><p>早期投资人取得 6% 股权</p></article>
+          <article><time>2017</time><b>国资进入</b><p>工商口径约 1.02 亿元入股<br /><small>之后发生出资与控制权纠纷</small></p></article>
+          <article><time>持续</time><b>多种支持</b><p>股东借款、局部采购、首都信息运维</p></article>
+        </div>
+        <p className="survival-conclusion">融资可以把时间往后推，却不能替代稳定、可预算的长期购买方。</p>
+      </div>
+    ),
+  },
+  {
+    id: "hospital-miniapps",
+    section: "医院自建",
+    label: "为什么都做小程序",
+    sources: [
+      { title: "清华大学第一附属医院互联网诊疗流程", url: hospitalMiniProgram },
+      { title: "北京市门诊预约诊疗服务管理规范", url: outpatientRules },
+      { title: "小程序指引截图：用户提供素材" },
+    ],
+    content: (
+      <div className="slide-pad miniapp-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">这部分变化，我亲身经历过</p><h2>医院做小程序，不只是为了抢入口</h2></header>
+        <div className="miniapp-layout">
+          <div className="miniapp-services"><span>预约挂号</span><span>报告查询</span><span>候诊提醒</span><span>医保结算</span><span>视频复诊</span><span>电子处方</span><span>药品配送</span><span>随访</span></div>
+          <figure className="miniapp-phone image-shell"><SlideImage src={asset("mini-program-guide.png")} alt="医院及京通小程序挂号指引" /></figure>
+        </div>
+        <div className="miniapp-rule"><strong>新的分工</strong><span>全市平台管理公共号源；医院平台负责更深的诊疗服务。</span></div>
+      </div>
+    ),
+  },
+  {
+    id: "conflict-2022",
+    section: "关停风波",
+    label: "商业纠纷公开化",
+    sources: [
+      { title: "北京市卫健委：网传京医通将停运回应", url: healthCommission2022 },
+      { title: "停运通知与新闻画面：用户提供素材" },
+    ],
+    content: (
+      <div className="slide-pad conflict-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2022.04 · 风险第一次公开</p><h2>商业纠纷，撞上了公共服务连续性</h2></header>
+        <div className="conflict-layout">
+          <div className="conflict-images"><figure className="notice-tall image-shell"><SlideImage src={asset("crisis-notice-2022.png")} alt="怡合春天停运通知" /></figure><figure className="news-frame image-shell"><SlideImage src={asset("cctv-crisis-2022.jpg")} alt="新闻报道京医通将保障运行" /></figure></div>
+          <div className="evidence-levels">
+            <article className="evidence-level confirmed"><span>官方确认</span><p>怡合春天是线上运营方，北京银行是出资建设方，双方存在纠纷。</p></article>
+            <article className="evidence-level claimed"><span>一方主张</span><p>“七年垫资数亿元、出资方未履约”来自怡合春天。</p></article>
+            <article className="evidence-level unknown"><span>仍未公开</span><p>完整合同、具体金额与最终法律责任。</p></article>
+          </div>
+        </div>
+        <blockquote>2022 年没有立即停运；主管部门先要求保持服务，再推动双方协商。</blockquote>
+      </div>
+    ),
+  },
+  {
+    id: "account-shift",
+    section: "同一年",
+    label: "医保存折也变了",
+    sources: [
+      { title: "北京市医保局：2022 年个人账户定向使用", url: medicalAccount2022 },
+      { title: "北京银行 2020 年社会责任报告", url: bankReport2020 },
+    ],
+    content: (
+      <div className="slide-pad account-shift-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2022.09 · 另一条线</p><h2>新划入的医保个人账户资金，不再进入医保存折</h2></header>
+        <div className="account-shift">
+          <section><span>过去</span><div className="account-path"><b>医保个人账户</b><Arrow /><b>北京银行医保存折</b><Arrow /><b>可支取</b></div></section>
+          <section><span>改革后</span><div className="account-path new"><b>医保个人账户</b><Arrow /><b>医保系统内部记账</b><Arrow /><b>定向使用</b></div></section>
+        </div>
+        <p className="causal-note"><strong>不能直接画等号：</strong>没有证据证明医保存折改革导致京医通关停；它说明医疗入口已经从“折、卡、银行账户”转向“码、公共身份、多渠道”。</p>
+      </div>
+    ),
+  },
+  {
+    id: "migration-2023",
+    section: "正式下线",
+    label: "公共服务迁移",
+    sources: [
+      { title: "2023 年京医通线上预约挂号下线信息", url: offline2023 },
+      { title: "北京 114 预约挂号平台升级", url: platform114 },
+    ],
+    content: (
+      <div className="slide-pad migration-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">2023.04 · 这一次真的下线</p><h2>京医通退出线上预约，服务没有跟着消失</h2></header>
+        <div className="migration-flow">
+          <figure className="migration-notice image-shell"><SlideImage src={asset("offline-notice-2023.png")} alt="京医通线上预约停止通知" /></figure>
+          <div className="migration-arrow" aria-hidden="true"><span>承接</span><b>→</b></div>
+          <div className="new-entry"><figure className="phone-shot image-shell"><SlideImage src={asset("mini-program-guide.png")} alt="京通小程序挂号指引" /></figure><div className="entry-list"><span>北京 114</span><span>京通</span><span>医院公众号 / App / 小程序</span></div></div>
+        </div>
+        <div className="migration-footer"><span>线上入口迁移</span><span className="still">公共预约服务继续</span></div>
+      </div>
+    ),
+  },
+  {
+    id: "layers",
+    section: "回到机器",
+    label: "为什么设备仍然存在",
+    sources: [
+      { title: "2023 年京医通线上预约挂号下线信息", url: offline2023 },
+      { title: "现场照片：用户提供素材" },
+    ],
+    content: (
+      <div className="slide-pad layer-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">现在可以回答最初的问题</p><h2>同一个品牌下面，各层退出速度不同</h2></header>
+        <div className="layer-stack" aria-label="京医通不同组成部分的退出速度">
+          <div className="system-layer layer-online"><span className="layer-no">04</span><strong>线上预约</strong><span>2023 年正式下线</span></div>
+          <div className="system-layer layer-platform"><span className="layer-no">03</span><strong>历史账户</strong><span>余额、数据与客服仍需处理</span></div>
+          <div className="system-layer layer-hospital"><span className="layer-no">02</span><strong>医院接口</strong><span>按医院改造周期逐步替换</span></div>
+          <div className="system-layer layer-physical"><span className="layer-no">01</span><strong>机器与卡</strong><span>存量资产仍能承担现场服务</span></div>
+        </div>
+        <p className="layer-conclusion">我看到的不是“还活着的京医通”，而是系统退出后仍在工作的组成部分。</p>
+      </div>
+    ),
+  },
+  {
+    id: "four-ledgers",
+    section: "四方的账",
+    label: "每一方看到的问题不同",
+    sources: [
+      { title: "北京市卫健委 2022 年回应", url: healthCommission2022 },
+      { title: "北京银行历年报告与媒体调查", url: bankReport2020 },
+    ],
+    content: (
+      <div className="slide-pad ledger-slide">
+        <header className="slide-header compact-header"><p className="eyebrow">不能把“政府”或“京医通”当成单一主体</p><h2>四方都参与了，但算的不是同一本账</h2></header>
+        <div className="ledger-grid">
+          <article><span>服务商</span><b>建设与运维</b><p>首都信息负责早期卡和后台；怡合春天负责线上平台。长期收入、产权和合同边界不清。</p></article>
+          <article><span>北京银行</span><b>资金与医疗金融</b><p>早期有结算和入口价值；环境变化后，持续投入边界发生争议。</p></article>
+          <article><span>医疗体系</span><b>号源与现场流程</b><p>医院改系统、铺设备、保秩序；服务越深入，越需要建设自己的平台。</p></article>
+          <article><span>监管与公共购买</span><b>公平、合规与连续性</b><p>114 有明确采购；京医通纠纷后先保服务，再建设替代入口。</p></article>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "answer",
+    section: "最后",
+    label: "我得到的答案",
+    content: (
+      <div className="answer-slide">
+        <p className="eyebrow">我最初只想知道：为什么机器还在</p>
+        <h2>挂号入口消失了，<br />基础设施不会同时消失。</h2>
+        <div className="answer-path"><span>一张卡</span><Arrow /><span>统一入口</span><Arrow /><span>公共依赖</span><Arrow /><span>服务迁移</span></div>
+        <p className="answer-body">一个普通患者看到的是京医通变成了医院小程序和 114；背后变化的，是资金、系统、医院和公共服务的关系。</p>
+        <div className="discussion-question"><span>留给我们的讨论</span><strong>当一个技术项目变成基础设施，谁为它的长期维护和退出负责？</strong></div>
+      </div>
+    ),
+  },
+];
+
 export default function Home() {
   const [current, setCurrent] = useState(0);
   const [showSources, setShowSources] = useState(false);
@@ -562,7 +1091,7 @@ export default function Home() {
   const touchStart = useRef<number | null>(null);
 
   const goTo = useCallback((index: number) => {
-    setCurrent(Math.max(0, Math.min(slides.length - 1, index)));
+    setCurrent(Math.max(0, Math.min(storySlides.length - 1, index)));
     setShowSources(false);
   }, []);
 
@@ -580,7 +1109,7 @@ export default function Home() {
       } else if (event.key === "Home") {
         goTo(0);
       } else if (event.key === "End") {
-        goTo(slides.length - 1);
+        goTo(storySlides.length - 1);
       } else if (event.key.toLowerCase() === "o") {
         setOverview((value) => !value);
       } else if (event.key === "Escape") {
@@ -592,8 +1121,8 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [goTo, next, previous]);
 
-  const activeSlide = slides[current];
-  const progress = useMemo(() => ((current + 1) / slides.length) * 100, [current]);
+  const activeSlide = storySlides[current];
+  const progress = useMemo(() => ((current + 1) / storySlides.length) * 100, [current]);
 
   const toggleFullscreen = async () => {
     if (!document.fullscreenElement) {
@@ -626,7 +1155,7 @@ export default function Home() {
 
         <div className="slide-chrome">
           <span className="section-name">{activeSlide.section}</span>
-          <span className="slide-number">{String(current + 1).padStart(2, "0")} / {slides.length}</span>
+          <span className="slide-number">{String(current + 1).padStart(2, "0")} / {storySlides.length}</span>
         </div>
 
         {showSources && activeSlide.sources && (
@@ -651,7 +1180,7 @@ export default function Home() {
       <nav className="deck-controls" aria-label="演示控制">
         <button type="button" onClick={previous} disabled={current === 0} aria-label="上一页">←</button>
         <div className="progress-track" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
-        <button type="button" onClick={next} disabled={current === slides.length - 1} aria-label="下一页">→</button>
+        <button type="button" onClick={next} disabled={current === storySlides.length - 1} aria-label="下一页">→</button>
         <button type="button" className="text-control" onClick={() => setOverview(true)}>总览</button>
         {activeSlide.sources && (
           <button type="button" className="text-control" onClick={() => setShowSources((value) => !value)}>来源</button>
@@ -662,11 +1191,11 @@ export default function Home() {
       {overview && (
         <div className="overview" role="dialog" aria-modal="true" aria-label="幻灯片总览">
           <div className="overview-head">
-            <div><span>SLIDE MAP</span><strong>14 页叙事总览</strong></div>
+            <div><span>SLIDE MAP</span><strong>{storySlides.length} 页叙事总览</strong></div>
             <button type="button" onClick={() => setOverview(false)} aria-label="关闭总览">×</button>
           </div>
           <div className="overview-grid">
-            {slides.map((slide, index) => (
+            {storySlides.map((slide, index) => (
               <button
                 type="button"
                 key={slide.id}
