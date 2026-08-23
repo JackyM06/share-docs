@@ -1038,11 +1038,11 @@ const storySlides: Slide[] = [
     content: (
       <div className="slide-pad layer-slide">
         <header className="slide-header compact-header"><p className="eyebrow">现在可以回答最初的问题</p><h2>同一个品牌下面，各层退出速度不同</h2></header>
-        <div className="layer-stack" aria-label="京医通不同组成部分的退出速度">
-          <div className="system-layer layer-online"><span className="layer-no">04</span><strong>线上预约</strong><span>2023 年正式下线</span></div>
-          <div className="system-layer layer-platform"><span className="layer-no">03</span><strong>历史账户</strong><span>余额、数据与客服仍需处理</span></div>
-          <div className="system-layer layer-hospital"><span className="layer-no">02</span><strong>医院接口</strong><span>按医院改造周期逐步替换</span></div>
-          <div className="system-layer layer-physical"><span className="layer-no">01</span><strong>机器与卡</strong><span>存量资产仍能承担现场服务</span></div>
+        <div className="generated-layer-visual image-shell" aria-label="京医通线上入口、院内系统与实体终端的分层结构">
+          <SlideImage src={asset("generated-system-layers.png")} alt="京医通三层系统结构示意图" />
+          <div className="generated-layer-label layer-label-online"><strong>线上预约</strong><span>2023 年下线</span></div>
+          <div className="generated-layer-label layer-label-system"><strong>账户、数据、医院接口</strong><span>按改造周期逐步迁移</span></div>
+          <div className="generated-layer-label layer-label-physical"><strong>机器与卡</strong><span>存量资产继续服务</span></div>
         </div>
         <p className="layer-conclusion">我看到的不是“还活着的京医通”，而是系统退出后仍在工作的组成部分。</p>
       </div>
@@ -1059,11 +1059,13 @@ const storySlides: Slide[] = [
     content: (
       <div className="slide-pad ledger-slide">
         <header className="slide-header compact-header"><p className="eyebrow">不能把“政府”或“京医通”当成单一主体</p><h2>四方都参与了，但算的不是同一本账</h2></header>
-        <div className="ledger-grid">
-          <article><span>服务商</span><b>建设与运维</b><p>首都信息负责早期卡和后台；怡合春天负责线上平台。长期收入、产权和合同边界不清。</p></article>
-          <article><span>北京银行</span><b>资金与医疗金融</b><p>早期有结算和入口价值；环境变化后，持续投入边界发生争议。</p></article>
-          <article><span>医疗体系</span><b>号源与现场流程</b><p>医院改系统、铺设备、保秩序；服务越深入，越需要建设自己的平台。</p></article>
-          <article><span>监管与公共购买</span><b>公平、合规与连续性</b><p>114 有明确采购；京医通纠纷后先保服务，再建设替代入口。</p></article>
+        <div className="generated-party-visual image-shell" aria-label="服务商、银行、医疗部门和监管部门围绕京医通形成的四方关系">
+          <SlideImage src={asset("generated-four-parties.png")} alt="京医通四方关系结构示意图" />
+          <div className="party-label party-service"><strong>服务商</strong><span>建设与运维</span></div>
+          <div className="party-label party-bank"><strong>银行</strong><span>资金与医疗金融</span></div>
+          <div className="party-label party-medical"><strong>医疗部门</strong><span>号源与现场流程</span></div>
+          <div className="party-label party-regulator"><strong>监管部门</strong><span>公平、合规与连续性</span></div>
+          <div className="party-center"><span>共同依赖</span><strong>京医通</strong></div>
         </div>
       </div>
     ),
