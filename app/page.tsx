@@ -68,8 +68,9 @@ const slides: Slide[] = [
       <div className="cover-grid">
         <div className="cover-copy">
           <p className="eyebrow">团队内部周例分享</p>
+          <p className="cover-prefix">你还记得曾经的</p>
           <h1>京医通</h1>
-          <p className="cover-subtitle">一个数字基础设施的生命周期</p>
+          <p className="cover-suffix">吗？</p>
           <div className="cover-rule" />
           <p className="cover-kicker">从医院里还在运行的机器说起</p>
         </div>

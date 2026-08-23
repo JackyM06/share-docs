@@ -144,7 +144,10 @@ h2 {
 /* Cover */
 .cover-grid { height: 100%; display: grid; grid-template-columns: 46% 54%; }
 .cover-copy { padding: 13% 8% 10% 15%; display: flex; flex-direction: column; justify-content: center; }
-.cover-subtitle { margin: 0; font-size: clamp(18px, 2vw, 34px); line-height: 1.35; color: var(--ink-soft); }
+.cover-prefix,
+.cover-suffix { margin: 0; color: var(--ink-soft); font-size: clamp(18px, 2vw, 34px); line-height: 1.3; }
+.cover-prefix { margin-bottom: 0.55rem; }
+.cover-suffix { margin-top: 0.55rem; }
 .cover-rule { width: 52px; height: 4px; margin: 2.1rem 0 1.1rem; background: var(--coral); border-radius: 4px; }
 .cover-kicker { margin: 0; font-size: clamp(12px, 1.15vw, 20px); color: var(--ink-soft); }
 .cover-photo { position: relative; margin: 3.3% 3.3% 3.3% 0; border-radius: 12px; }

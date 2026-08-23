@@ -28,8 +28,10 @@ test("server-renders the Jingyitong slide deck", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>京医通：一个数字基础设施的生命周期<\/title>/i);
-  assert.match(html, /一个数字基础设施的生命周期/);
+  assert.match(html, /<title>你还记得曾经的京医通吗？<\/title>/i);
+  assert.match(html, /你还记得曾经的/);
+  assert.match(html, /<h1>京医通<\/h1>/);
+  assert.match(html, /吗？/);
   assert.match(html, /从医院里还在运行的机器说起/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
