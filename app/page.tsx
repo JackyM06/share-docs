@@ -121,9 +121,9 @@ const slides: Slide[] = [
         />
         <div className="personal-shade" />
         <div className="personal-copy">
-          <p className="eyebrow eyebrow-light">2021 年以后</p>
-          <h2>我不是一个<br />经常去医院的人</h2>
-          <p>办了北京社保卡之后，我只是偶尔看病，却刚好经历了挂号入口的变化。</p>
+          <p className="eyebrow eyebrow-light">2021 年，办了北京社保卡以后</p>
+          <h2>我经历的<br />挂号入口变了</h2>
+          <p>手机里的京医通逐渐消失，医院小程序和 114 接了上来。</p>
           <div className="personal-route" aria-label="我经历的挂号入口变化">
             <span>京医通</span><Arrow /><span>医院小程序</span><Arrow /><span>114</span>
           </div>
@@ -627,9 +627,9 @@ const storySlides: Slide[] = [
         <SlideImage src={asset("kiosks-current.jpg")} alt="医院内的京医通自助终端" className="personal-photo" />
         <div className="personal-shade" />
         <div className="personal-copy">
-          <p className="eyebrow eyebrow-light">2021 年以后</p>
-          <h2>我不是一个<br />经常去医院的人</h2>
-          <p>办了北京社保卡之后，我只是偶尔看病，却刚好经历了挂号入口的变化。</p>
+          <p className="eyebrow eyebrow-light">2021 年，办了北京社保卡以后</p>
+          <h2>我经历的<br />挂号入口变了</h2>
+          <p>手机里的京医通逐渐消失，医院小程序和 114 接了上来。</p>
           <div className="personal-route" aria-label="我经历的挂号入口变化">
             <span>京医通</span><Arrow /><span>医院小程序</span><Arrow /><span>114</span>
           </div>
