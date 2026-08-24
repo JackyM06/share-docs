@@ -634,10 +634,10 @@ const storySlides: Slide[] = [
         <SlideImage src={asset("kiosks-current.jpg")} alt="医院内的京医通自助终端" className="personal-photo" />
         <div className="personal-shade" />
         <div className="personal-copy">
-          <p className="eyebrow eyebrow-light">2021 年以后</p>
-          <h2>手机里的<br />挂号入口变了</h2>
-          <p>办了北京社保卡后，京医通逐渐消失，医院小程序和 114 接了上来。</p>
-          <div className="personal-route" aria-label="手机挂号入口的变化">
+          <p className="eyebrow eyebrow-light">2021 年，我办了北京社保卡</p>
+          <h2>手机里的<br />挂号入口也换了</h2>
+          <p>后来每次看病，京医通越来越少出现，医院小程序和 114 接了上来。</p>
+          <div className="personal-route" aria-label="我经历的手机挂号入口变化">
             <span>京医通</span><Arrow /><span>医院小程序</span><Arrow /><span>114</span>
           </div>
         </div>
@@ -654,7 +654,7 @@ const storySlides: Slide[] = [
         <SlideImage src={asset("kiosks-current.jpg")} alt="仍摆放在医院内的京医通自助终端" className="full-bleed" />
         <div className="photo-shade" />
         <div className="question-copy">
-          <p className="eyebrow eyebrow-light">但医院里的机器还在</p>
+          <p className="eyebrow eyebrow-light">直到后来，我又在医院里见到它</p>
           <h2>京医通不是已经关停了吗？</h2>
           <p>为什么医院里还有这么多京医通设备？</p>
         </div>
@@ -671,7 +671,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad">
-        <header className="slide-header"><p className="eyebrow">2023.04.24</p><h2>停止的是线上预约，不是整套京医通</h2></header>
+        <header className="slide-header"><p className="eyebrow">我先找到 2023 年的下线通知</p><h2>通知里停的是线上预约，不是整套京医通</h2></header>
         <div className="evidence-split">
           <figure className="notice-card">
             <SlideImage src={asset("offline-notice-2023.png")} alt="京医通线上预约挂号服务停止通知" />
@@ -696,7 +696,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad dual-system-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2011 → 2012</p><h2>114 和京医通，一开始解决的是两件事</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">我原以为：114 取代了京医通</p><h2>但它们一开始解决的是两件事</h2></header>
         <div className="dual-system-grid">
           <section className="system-card system-114">
             <div className="system-copy"><time>2011</time><strong>114</strong><p>把不同医院的号源放到一个入口</p><div className="system-question">先解决：去哪里看？</div></div>
@@ -746,9 +746,9 @@ const storySlides: Slide[] = [
     content: (
       <div className="bank-grid">
         <div className="bank-copy">
-          <p className="eyebrow">把时间再往前推十年</p>
-          <h2>北京银行早已在医保体系里</h2>
-          <p className="body-large">2001 年起，北京市商业银行被委托承担医保基金结算和存储。医保存折、社保卡和医院实时结算，已经把银行、患者与医院连接在一起。</p>
+          <p className="eyebrow">接着，我有了第二个问题</p>
+          <h2>为什么一张就诊卡，要由北京银行来做？</h2>
+          <p className="body-large">答案要往前追到 2001 年：北京市商业银行被委托承担医保基金结算和存储。医保存折、社保卡和医院实时结算，早已把银行、患者与医院连接在一起。</p>
           <p className="inference-note">京医通更像这条医疗金融基础设施向非医保患者的一次外延。</p>
         </div>
         <div className="bank-visual">
@@ -769,14 +769,14 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad generation-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2012 · 线下系统</p><h2>一张卡落进医院，需要四方一起改</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">我继续查 2012 年的合作名单</p><h2>最初的技术服务商，其实不是怡合春天</h2></header>
         <div className="generation-flow">
           <article><div className="actor-mark actor-medical">医</div><span>医疗管理部门</span><p>组织市属医院<br />推动流程统一</p></article><Arrow />
           <article><div className="actor-logo bank-actor"><SlideImage src={asset("logo-bank-of-beijing.png")} alt="北京银行标志" /></div><span>北京银行</span><p>项目与金融支持<br />账户和结算</p></article><Arrow />
           <article><div className="actor-logo capinfo-actor"><SlideImage src={asset("logo-capinfo.png")} alt="首都信息标志" /></div><span>首都信息</span><p>卡系统、后台<br />医院接口</p></article><Arrow />
           <article><div className="actor-photo"><SlideImage src={asset("hospital-queue.jpg")} alt="医院窗口与现场人员" /></div><span>医院</span><p>HIS、收费、药房<br />设备与现场人员</p></article>
         </div>
-        <div className="generation-note"><strong>这里还没有怡合春天。</strong><span>最初的技术服务商是首都信息；线上运营方要到 2015 年才进入。</span></div>
+        <div className="generation-note"><strong>这里还没有怡合春天。</strong><span>首都信息负责卡系统、后台和医院接口；线上运营方要到 2015 年才进入。</span></div>
       </div>
     ),
   },
@@ -791,16 +791,18 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad web-era-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2015 · 进入微信</p><h2>手机里的那个京医通，这时才出现</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">2015 · 第二套京医通</p><h2>我熟悉的微信京医通，这时才出现</h2></header>
         <div className="web-era-grid">
           <div className="phone-product"><span>微信公众号</span><strong>申领 / 绑定</strong><strong>预约 / 支付</strong><strong>提醒 / 查询</strong></div>
-          <div className="web-era-actors">
-            <article><div className="web-actor-logo"><SlideImage src={asset("logo-tencent.png")} alt="腾讯标志" /></div><b>腾讯</b><span>微信与支付能力</span></article>
-            <article><div className="web-actor-wordmark"><strong>本木医疗</strong><small>怡合春天</small></div><b>怡合春天</b><span>线上产品与运营</span></article>
-            <article><div className="web-actor-logo"><SlideImage src={asset("logo-bank-of-beijing.png")} alt="北京银行标志" /></div><b>北京银行</b><span>项目、结算与资金支持</span></article>
+          <div className="web-era-right">
+            <div className="web-era-actors">
+              <article><div className="web-actor-logo"><SlideImage src={asset("logo-tencent.png")} alt="腾讯标志" /></div><b>腾讯</b><span>微信与支付能力</span></article>
+              <article><div className="web-actor-wordmark"><strong>本木医疗</strong><small>怡合春天</small></div><b>怡合春天</b><span>线上产品与运营</span></article>
+              <article><div className="web-actor-logo"><SlideImage src={asset("logo-bank-of-beijing.png")} alt="北京银行标志" /></div><b>北京银行</b><span>项目、结算与资金支持</span></article>
+            </div>
+            <p className="person-note"><b>马骏怎样把三方牵到一起？</b>媒体和项目参与者口述：腾讯提供微信和支付，北京银行扩大医疗覆盖，怡合春天负责产品与运营；具体牵线过程未见公开合同。</p>
           </div>
         </div>
-        <p className="person-note"><b>马骏把三块拼到一起：</b>据当事人和项目参与者回忆，腾讯要医疗支付场景，北京银行想扩大京医通覆盖，怡合春天承担线上产品与运营。</p>
       </div>
     ),
   },
@@ -815,7 +817,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad hospital-work-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2016 · 非急诊全面预约</p><h2>统一入口的背后，是许多不统一的医院</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">线上入口一扩张，我又遇到一个问题</p><h2>同一个入口，怎么接进不同的医院？</h2></header>
         <div className="hospital-work-layout">
           <figure className="hospital-work-sketch"><SlideImage src={asset("sketch-hospital-work.png")} alt="医院接入统一预约和院内服务时需要完成的工作简笔画" /></figure>
           <div className="work-exchange">
@@ -839,7 +841,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad success-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2019 · 规模高点</p><h2>京医通的问题，从来不是没人用</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">查到 2019 年，它已经成了公共入口</p><h2>京医通的问题，从来不是没人用</h2></header>
         <div className="metrics-layout">
           <div className="metrics">
             <div className="metric metric-primary"><strong>1,690<span>万</span></strong><p>累计发卡</p></div>
@@ -862,7 +864,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad business-loop-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">早期的银医合作</p><h2>银行投入的回报，不只来自挂号</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">于是我开始找它的账</p><h2>对患者免费的京医通，银行为什么愿意投？</h2></header>
         <div className="business-loop-visual">
           <figure><SlideImage src={asset("sketch-bank-loop.png")} alt="银行投入、医院使用、患者进入和价值回流的简笔画循环" /></figure>
           <div className="loop-captions"><span><b>银行投入</b>系统 · 卡片 · 设备</span><span><b>医院使用</b>结算 · 支付 · 服务</span><span><b>患者进入</b>预存 · 缴费 · 账户</span><span><b>价值回流</b>资金沉淀 · 客户关系</span></div>
@@ -881,7 +883,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad erosion-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2015 年以后</p><h2>入口价值被分流，维护成本却留了下来</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">可这笔账，后来慢慢变了</p><h2>入口价值被分流，维护成本却留了下来</h2></header>
         <div className="erosion-visual">
           <figure><SlideImage src={asset("sketch-entry-fragmentation.png")} alt="早期单一入口与后来多渠道分流、但运维成本仍然存在的简笔画" /></figure>
           <div className="erosion-labels"><span><b>早期</b>患者 → 京医通 → 医院</span><span><b>后来</b>微信 · 支付宝 · 医保码 · 114 · 医院平台</span></div>
@@ -901,7 +903,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad payment-compare-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">同样对患者免费</p><h2>114 免费，但不是没人付钱</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">然后，我查到 114 背后有一笔明确的钱</p><h2>对患者免费，不等于没人付钱</h2></header>
         <div className="payment-compare">
           <section className="payment-card paid"><div className="payment-copy"><span className="payment-name">114</span><strong>3 元 / 次</strong><p>每成功预约一次，财政购买服务</p><div className="payer">财政购买服务 → 北京联通运营</div></div><figure className="payment-visual"><SlideImage src={asset("114-platform-official.jpg")} alt="北京市统一预约挂号平台官方页面" /></figure></section>
           <section className="payment-card unclear"><div className="payment-copy"><span className="payment-name">京医通</span><strong>未见</strong><p>没有公开的同类按量补贴</p><div className="payer">北京银行出资框架 → 怡合春天运营</div></div><figure className="payment-visual jyt-payment-visual"><SlideImage src={asset("kiosk-card-selection.png")} alt="京医通院内自助机与卡入口" /></figure></section>
@@ -921,7 +923,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad subsidy-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">把两组媒体口径放到一起</p><h2>按同样口径，补贴足以覆盖运维，还可能盈利</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">于是我试着算了一笔账</p><h2>如果京医通也按 3 元 / 次购买服务呢？</h2></header>
         <div className="subsidy-math">
           <section><span>按 114 的购买标准</span><div><b>3,500 万次</b><i>×</i><b>3 元</b><i>=</i><strong>1.05 亿元 / 年</strong></div></section>
           <section><span>运营方提出的服务费</span><div><b>500 万 / 月</b><i>×</i><b>12</b><i>=</i><strong>6,000 万元 / 年</strong></div></section>
@@ -943,14 +945,14 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad survival-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2015—2022</p><h2>长期付费没有落实，系统却又运行了七年</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">可这笔长期购买并没有落地</p><h2>没有稳定补贴，它为什么还能跑七年？</h2></header>
         <div className="survival-track">
           <article><time>2015</time><b>约 500 万</b><p>媒体称北京银行提供过渡资金<br /><small>未见公开合同</small></p></article>
           <article><time>2015</time><b>1,530 万</b><p>早期投资人取得 6% 股权</p></article>
           <article><time>2017</time><b>国资进入</b><p>工商口径约 1.02 亿元入股<br /><small>之后发生出资与控制权纠纷</small></p></article>
           <article><time>持续</time><b>多种支持</b><p>股东借款、局部采购、首都信息运维</p></article>
         </div>
-        <p className="survival-conclusion">融资可以把时间往后推，却不能替代稳定、可预算的长期购买方。</p>
+        <p className="survival-conclusion">答案是过渡资金、股权、借款和局部采购的拼接；它们能把时间往后推，却不能替代稳定、可预算的长期购买方。</p>
       </div>
     ),
   },
@@ -965,7 +967,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad miniapp-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2020 年前后</p><h2>医院做小程序，不只是为了抢入口</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">这也解释了我后来遇到的小程序</p><h2>医院把更深的诊疗服务，接回了自己手里</h2></header>
         <div className="miniapp-layout">
           <div className="miniapp-services"><span>预约挂号</span><span>报告查询</span><span>候诊提醒</span><span>医保结算</span><span>视频复诊</span><span>电子处方</span><span>药品配送</span><span>随访</span></div>
           <figure className="miniapp-phone image-shell"><SlideImage src={asset("mini-program-guide.png")} alt="医院及京通小程序挂号指引" /></figure>
@@ -984,7 +986,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad conflict-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2022.04 · 风险第一次公开</p><h2>商业纠纷，撞上了公共服务连续性</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">答案最终在 2022 年公开裂开</p><h2>商业纠纷，撞上了公共服务连续性</h2></header>
         <div className="conflict-layout">
           <div className="conflict-images"><figure className="notice-tall image-shell"><SlideImage src={asset("crisis-notice-2022.png")} alt="怡合春天停运通知" /></figure><figure className="news-frame image-shell"><SlideImage src={asset("cctv-crisis-2022.jpg")} alt="新闻报道京医通将保障运行" /></figure></div>
           <div className="evidence-levels">
@@ -1007,7 +1009,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad account-shift-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2022.09 · 另一条线</p><h2>新划入的医保个人账户资金，不再进入医保存折</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">沿着“为什么是北京银行”，我还看到一条旁证</p><h2>2022 年，医保个人账户不再进入医保存折</h2></header>
         <div className="account-shift">
           <section><span>过去</span><div className="account-path"><b>医保个人账户</b><Arrow /><b>北京银行医保存折</b><Arrow /><b>可支取</b></div></section>
           <section><span>改革后</span><div className="account-path new"><b>医保个人账户</b><Arrow /><b>医保系统内部记账</b><Arrow /><b>定向使用</b></div></section>
@@ -1026,7 +1028,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad migration-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2023.04 · 这一次真的下线</p><h2>京医通退出线上预约，服务没有跟着消失</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">直到 2023 年，线上入口才正式退出</p><h2>京医通退出线上预约，服务没有跟着消失</h2></header>
         <div className="migration-flow">
           <figure className="migration-notice image-shell"><SlideImage src={asset("offline-notice-2023.png")} alt="京医通线上预约停止通知" /></figure>
           <div className="migration-arrow" aria-hidden="true"><span>承接</span><b>→</b></div>
@@ -1046,7 +1048,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad layer-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">线上下线之后</p><h2>同一个品牌下面，各层退出速度不同</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">讲到这里，再回到最初那台机器</p><h2>为什么线上关了，机器还在？</h2></header>
         <div className="layer-sketch" aria-label="京医通线上入口、院内系统与实体终端的退出顺序">
           <figure><SlideImage src={asset("sketch-system-layers.png")} alt="线上入口关闭、接口迁移和实体终端继续使用的简笔画" /></figure>
           <div className="layer-steps"><span><b>线上预约</b>2023 年下线</span><span><b>账户、数据、接口</b>随医院改造逐步迁移</span><span><b>机器与卡</b>存量资产继续服务</span></div>
@@ -1065,12 +1067,12 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad ledger-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">京医通不是一个单一主体</p><h2>四方都参与了，但算的不是同一本账</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">最后，把四条线放回一张图</p><h2>四方都参与了，但算的不是同一本账</h2></header>
         <div className="party-sketch" aria-label="服务商、银行、医疗部门和监管部门围绕京医通形成的四方关系">
           <figure><SlideImage src={asset("sketch-four-parties.png")} alt="服务商、银行、医疗部门和监管部门围绕京医通的简笔画" /></figure>
           <div className="party-label party-service"><strong>服务商</strong><span>建设、产品与运维成本</span></div>
           <div className="party-label party-bank"><strong>银行</strong><span>投入、结算与医疗金融价值</span></div>
-          <div className="party-label party-medical"><strong>医疗部门</strong><span>号源、接口与现场流程</span></div>
+          <div className="party-label party-medical"><strong>医院 / 医疗部门</strong><span>号源、接口与现场流程</span></div>
           <div className="party-label party-regulator"><strong>监管部门</strong><span>公平、合规与服务连续性</span></div>
         </div>
       </div>
@@ -1082,15 +1084,47 @@ const storySlides: Slide[] = [
     label: "回到最初的问题",
     content: (
       <div className="answer-slide">
-        <p className="eyebrow">我最初只想知道：为什么机器还在</p>
+        <p className="eyebrow">我从一台还在工作的旧机器开始</p>
         <h2>挂号入口消失了，<br />基础设施不会同时消失。</h2>
         <div className="answer-path"><span>一张卡</span><Arrow /><span>统一入口</span><Arrow /><span>公共依赖</span><Arrow /><span>服务迁移</span></div>
-        <p className="answer-body">一个普通患者看到的是京医通变成了医院小程序和 114；背后变化的，是资金、系统、医院和公共服务的关系。</p>
+        <p className="answer-body">我在手机里看到的是京医通变成了医院小程序和 114；一路追下去，真正变化的是资金、系统、医院和公共服务的关系。</p>
         <div className="discussion-question"><span>留给我们的讨论</span><strong>当一个技术项目变成基础设施，谁为它的长期维护和退出负责？</strong></div>
       </div>
     ),
   },
 ];
+
+const storySlideOrder = [
+  "cover",
+  "personal-opening",
+  "still-here",
+  "not-the-same-layer",
+  "two-systems",
+  "card-2012",
+  "bank-prehistory",
+  "first-generation",
+  "second-generation",
+  "hospital-work",
+  "success",
+  "business-loop",
+  "erosion",
+  "hospital-miniapps",
+  "account-shift",
+  "three-yuan",
+  "subsidy-attempt",
+  "seven-years",
+  "conflict-2022",
+  "migration-2023",
+  "layers",
+  "four-ledgers",
+  "answer",
+] as const;
+
+const presentationSlides = storySlideOrder.map((id) => {
+  const slide = storySlides.find((item) => item.id === id);
+  if (!slide) throw new Error(`Missing story slide: ${id}`);
+  return slide;
+});
 
 export default function Home() {
   const [current, setCurrent] = useState(0);
@@ -1099,7 +1133,7 @@ export default function Home() {
   const touchStart = useRef<number | null>(null);
 
   const goTo = useCallback((index: number) => {
-    setCurrent(Math.max(0, Math.min(storySlides.length - 1, index)));
+    setCurrent(Math.max(0, Math.min(presentationSlides.length - 1, index)));
     setShowSources(false);
   }, []);
 
@@ -1117,7 +1151,7 @@ export default function Home() {
       } else if (event.key === "Home") {
         goTo(0);
       } else if (event.key === "End") {
-        goTo(storySlides.length - 1);
+        goTo(presentationSlides.length - 1);
       } else if (event.key.toLowerCase() === "o") {
         setOverview((value) => !value);
       } else if (event.key === "Escape") {
@@ -1129,8 +1163,8 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [goTo, next, previous]);
 
-  const activeSlide = storySlides[current];
-  const progress = useMemo(() => ((current + 1) / storySlides.length) * 100, [current]);
+  const activeSlide = presentationSlides[current];
+  const progress = useMemo(() => ((current + 1) / presentationSlides.length) * 100, [current]);
 
   const toggleFullscreen = async () => {
     if (!document.fullscreenElement) {
@@ -1166,7 +1200,7 @@ export default function Home() {
 
         <div className="slide-chrome">
           <span className="section-name">{activeSlide.section}</span>
-          <span className="slide-number">{String(current + 1).padStart(2, "0")} / {storySlides.length}</span>
+          <span className="slide-number">{String(current + 1).padStart(2, "0")} / {presentationSlides.length}</span>
         </div>
 
         {showSources && activeSlide.sources && (
@@ -1191,7 +1225,7 @@ export default function Home() {
       <nav className="deck-controls" aria-label="演示控制">
         <button type="button" onClick={previous} disabled={current === 0} aria-label="上一页">←</button>
         <div className="progress-track" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
-        <button type="button" onClick={next} disabled={current === storySlides.length - 1} aria-label="下一页">→</button>
+        <button type="button" onClick={next} disabled={current === presentationSlides.length - 1} aria-label="下一页">→</button>
         <button type="button" className="text-control" onClick={() => setOverview(true)}>总览</button>
         {activeSlide.sources && (
           <button type="button" className="text-control" onClick={() => setShowSources((value) => !value)}>来源</button>
@@ -1202,11 +1236,11 @@ export default function Home() {
       {overview && (
         <div className="overview" role="dialog" aria-modal="true" aria-label="幻灯片总览">
           <div className="overview-head">
-            <div><span>SLIDE MAP</span><strong>{storySlides.length} 页叙事总览</strong></div>
+            <div><span>SLIDE MAP</span><strong>{presentationSlides.length} 页叙事总览</strong></div>
             <button type="button" onClick={() => setOverview(false)} aria-label="关闭总览">×</button>
           </div>
           <div className="overview-grid">
-            {storySlides.map((slide, index) => (
+            {presentationSlides.map((slide, index) => (
               <button
                 type="button"
                 key={slide.id}
