@@ -49,6 +49,12 @@ const budget114 =
   "https://czj.beijing.gov.cn/zwxx/czyw/201912/t20191209_971200.html";
 const budget114Report =
   "https://news.ifeng.com/a/20160304/47683946_0.shtml";
+const chinaCityNews114 =
+  "https://paper.people.com.cn/zgcsb/images/2022-05/02/20/zgcsb2022050220.pdf";
+const sinaOperatingFee =
+  "https://finance.sina.cn/2022-04-20/detail-imcwipii5334085.d.html";
+const hospital114Integration =
+  "https://zyj.beijing.gov.cn/zyyxw/201912/t20191219_1333609.html";
 const hospitalMiniProgram =
   "https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202012/t20201204_2157296.html";
 const outpatientRules =
@@ -85,6 +91,7 @@ function SlideImage({
   );
 }
 
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const slides: Slide[] = [
   {
     id: "cover",
@@ -109,7 +116,7 @@ const slides: Slide[] = [
   },
   {
     id: "personal-opening",
-    section: "我的经历",
+    section: "入口变化",
     label: "入口悄悄变了",
     sources: [{ title: "现场照片：用户提供素材" }],
     content: (
@@ -619,7 +626,7 @@ const storySlides: Slide[] = [
   },
   {
     id: "personal-opening",
-    section: "我的经历",
+    section: "入口变化",
     label: "入口悄悄变了",
     sources: [{ title: "现场照片：用户提供素材" }],
     content: (
@@ -627,10 +634,10 @@ const storySlides: Slide[] = [
         <SlideImage src={asset("kiosks-current.jpg")} alt="医院内的京医通自助终端" className="personal-photo" />
         <div className="personal-shade" />
         <div className="personal-copy">
-          <p className="eyebrow eyebrow-light">2021 年，办了北京社保卡以后</p>
-          <h2>我经历的<br />挂号入口变了</h2>
-          <p>手机里的京医通逐渐消失，医院小程序和 114 接了上来。</p>
-          <div className="personal-route" aria-label="我经历的挂号入口变化">
+          <p className="eyebrow eyebrow-light">2021 年以后</p>
+          <h2>手机里的<br />挂号入口变了</h2>
+          <p>办了北京社保卡后，京医通逐渐消失，医院小程序和 114 接了上来。</p>
+          <div className="personal-route" aria-label="手机挂号入口的变化">
             <span>京医通</span><Arrow /><span>医院小程序</span><Arrow /><span>114</span>
           </div>
         </div>
@@ -647,7 +654,7 @@ const storySlides: Slide[] = [
         <SlideImage src={asset("kiosks-current.jpg")} alt="仍摆放在医院内的京医通自助终端" className="full-bleed" />
         <div className="photo-shade" />
         <div className="question-copy">
-          <p className="eyebrow eyebrow-light">直到我再次看到这些机器</p>
+          <p className="eyebrow eyebrow-light">但医院里的机器还在</p>
           <h2>京医通不是已经关停了吗？</h2>
           <p>为什么医院里还有这么多京医通设备？</p>
         </div>
@@ -689,16 +696,16 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad dual-system-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">我最初理解错了</p><h2>114 和京医通，一开始不是同类产品</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">2011 → 2012</p><h2>114 和京医通，一开始解决的是两件事</h2></header>
         <div className="dual-system-grid">
           <section className="system-card system-114">
-            <time>2011</time><strong>114</strong><p>把不同医院的号源放到一个入口</p>
-            <div className="system-question">去哪里看？</div>
+            <div className="system-copy"><time>2011</time><strong>114</strong><p>把不同医院的号源放到一个入口</p><div className="system-question">先解决：去哪里看？</div></div>
+            <figure className="system-visual phone-visual"><SlideImage src={asset("114-platform-official.jpg")} alt="北京市统一预约挂号平台页面" /></figure>
           </section>
           <div className="system-plus">+</div>
           <section className="system-card system-jyt">
-            <time>2012</time><strong>京医通</strong><p>让非北京医保患者跨院建卡与支付</p>
-            <div className="system-question">到了医院怎么办？</div>
+            <div className="system-copy"><time>2012</time><strong>京医通</strong><p>让非北京医保患者跨院建卡与支付</p><div className="system-question">再解决：到了医院怎么办？</div></div>
+            <figure className="system-visual card-visual"><SlideImage src={asset("jingyitong-card.jpg")} alt="京医通实体卡" /></figure>
           </section>
         </div>
         <p className="dual-conclusion">一次就医，原本可以先用 114 找号，再用京医通完成院内流程。</p>
@@ -764,10 +771,10 @@ const storySlides: Slide[] = [
       <div className="slide-pad generation-slide">
         <header className="slide-header compact-header"><p className="eyebrow">2012 · 线下系统</p><h2>一张卡落进医院，需要四方一起改</h2></header>
         <div className="generation-flow">
-          <article><span>医疗管理部门</span><p>组织市属医院<br />推动流程统一</p></article><Arrow />
-          <article><span>北京银行</span><p>项目与金融支持<br />账户和结算</p></article><Arrow />
-          <article><span>首都信息</span><p>卡系统、后台<br />医院接口</p></article><Arrow />
-          <article><span>医院</span><p>HIS、收费、药房<br />设备与现场人员</p></article>
+          <article><div className="actor-mark actor-medical">医</div><span>医疗管理部门</span><p>组织市属医院<br />推动流程统一</p></article><Arrow />
+          <article><div className="actor-logo bank-actor"><SlideImage src={asset("logo-bank-of-beijing.png")} alt="北京银行标志" /></div><span>北京银行</span><p>项目与金融支持<br />账户和结算</p></article><Arrow />
+          <article><div className="actor-logo capinfo-actor"><SlideImage src={asset("logo-capinfo.png")} alt="首都信息标志" /></div><span>首都信息</span><p>卡系统、后台<br />医院接口</p></article><Arrow />
+          <article><div className="actor-photo"><SlideImage src={asset("hospital-queue.jpg")} alt="医院窗口与现场人员" /></div><span>医院</span><p>HIS、收费、药房<br />设备与现场人员</p></article>
         </div>
         <div className="generation-note"><strong>这里还没有怡合春天。</strong><span>最初的技术服务商是首都信息；线上运营方要到 2015 年才进入。</span></div>
       </div>
@@ -784,16 +791,16 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad web-era-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">2015 · 进入微信</p><h2>我熟悉的那个京医通，这时才出现</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">2015 · 进入微信</p><h2>手机里的那个京医通，这时才出现</h2></header>
         <div className="web-era-grid">
           <div className="phone-product"><span>微信公众号</span><strong>申领 / 绑定</strong><strong>预约 / 支付</strong><strong>提醒 / 查询</strong></div>
           <div className="web-era-actors">
-            <article><b>腾讯</b><span>微信与支付能力</span></article>
-            <article><b>怡合春天</b><span>线上产品与运营</span></article>
-            <article><b>北京银行</b><span>项目、结算与资金支持</span></article>
+            <article><div className="web-actor-logo"><SlideImage src={asset("logo-tencent.png")} alt="腾讯标志" /></div><b>腾讯</b><span>微信与支付能力</span></article>
+            <article><div className="web-actor-wordmark"><strong>本木医疗</strong><small>怡合春天</small></div><b>怡合春天</b><span>线上产品与运营</span></article>
+            <article><div className="web-actor-logo"><SlideImage src={asset("logo-bank-of-beijing.png")} alt="北京银行标志" /></div><b>北京银行</b><span>项目、结算与资金支持</span></article>
           </div>
         </div>
-        <p className="person-note"><b>马骏</b>是怡合春天法定代表人。关于他如何牵线各方，主要来自匿名项目参与者和当事人口述，不是公开合同事实。</p>
+        <p className="person-note"><b>马骏把三块拼到一起：</b>据当事人和项目参与者回忆，腾讯要医疗支付场景，北京银行想扩大京医通覆盖，怡合春天承担线上产品与运营。</p>
       </div>
     ),
   },
@@ -803,18 +810,21 @@ const storySlides: Slide[] = [
     label: "医院实际做了什么",
     sources: [
       { title: "北京市医院管理局：2016 年非急诊全面预约", url: official2016 },
-      { title: "知乎《亲历京医通》：仅作场景线索", url: zhihuHospital },
+      { title: "医院接入 114 的 HIS 改造与现场安排", url: hospital114Integration },
+      { title: "知乎《亲历京医通》：医院侧场景线索", url: zhihuHospital },
     ],
     content: (
       <div className="slide-pad hospital-work-slide">
         <header className="slide-header compact-header"><p className="eyebrow">2016 · 非急诊全面预约</p><h2>统一入口的背后，是许多不统一的医院</h2></header>
-        <div className="hospital-work-grid">
-          <div className="hospital-core">医院</div>
-          <div className="work-chip chip-one">开放排班与号源</div><div className="work-chip chip-two">改造 HIS 接口</div>
-          <div className="work-chip chip-three">处理停诊与退号</div><div className="work-chip chip-four">支付、退款与对账</div>
-          <div className="work-chip chip-five">部署设备与人员</div><div className="work-chip chip-six">保障现场秩序</div>
+        <div className="hospital-work-layout">
+          <figure className="hospital-work-sketch"><SlideImage src={asset("sketch-hospital-work.png")} alt="医院接入统一预约和院内服务时需要完成的工作简笔画" /></figure>
+          <div className="work-exchange">
+            <section><span>医院 → 平台</span><strong>把真实诊疗流程接出来</strong><p>排班与号源 · HIS / 收费接口 · 停诊与退号状态</p></section>
+            <div className="exchange-arrow" aria-hidden="true">⇅</div>
+            <section><span>平台 → 医院</span><strong>把线上订单落回现场</strong><p>预约订单 · 支付退款对账 · 设备、人员与客服</p></section>
+          </div>
         </div>
-        <p className="scene-caveat">《亲历京医通》提供了医院工作人员视角，但页面标注“包含虚构创作”，这里只用于理解现场张力。</p>
+        <p className="scene-conclusion">统一入口的难点不在页面，而在每家医院都要完成这组双向改造。</p>
       </div>
     ),
   },
@@ -853,13 +863,11 @@ const storySlides: Slide[] = [
     content: (
       <div className="slide-pad business-loop-slide">
         <header className="slide-header compact-header"><p className="eyebrow">早期的银医合作</p><h2>银行投入的回报，不只来自挂号</h2></header>
-        <div className="business-loop">
-          <article><b>银行投入</b><span>系统 · 卡片 · 设备</span></article><Arrow />
-          <article><b>医院使用</b><span>结算 · 支付 · 便民服务</span></article><Arrow />
-          <article><b>患者进入</b><span>预存 · 缴费 · 长期账户</span></article><Arrow />
-          <article className="loop-return"><b>综合价值</b><span>医院关系 · 资金沉淀 · 客户入口</span></article>
+        <div className="business-loop-visual">
+          <figure><SlideImage src={asset("sketch-bank-loop.png")} alt="银行投入、医院使用、患者进入和价值回流的简笔画循环" /></figure>
+          <div className="loop-captions"><span><b>银行投入</b>系统 · 卡片 · 设备</span><span><b>医院使用</b>结算 · 支付 · 服务</span><span><b>患者进入</b>预存 · 缴费 · 账户</span><span><b>价值回流</b>资金沉淀 · 客户关系</span></div>
         </div>
-        <p className="inference-banner">这是结合银行业务与媒体采访得到的商业解释，不是北京银行公开披露的内部决策。</p>
+        <p className="loop-conclusion">早期这笔账能跑通：银行以基础设施投入，换取医疗场景、资金沉淀和长期客户关系。</p>
       </div>
     ),
   },
@@ -874,11 +882,11 @@ const storySlides: Slide[] = [
     content: (
       <div className="slide-pad erosion-slide">
         <header className="slide-header compact-header"><p className="eyebrow">2015 年以后</p><h2>入口价值被分流，维护成本却留了下来</h2></header>
-        <div className="worlds">
-          <section className="old-world"><span className="world-label">早期</span><div className="old-path"><span>患者</span><Arrow /><span>京医通</span><Arrow /><span>医院</span></div><p>入口集中，结算与账户价值相对清晰</p></section>
-          <section className="new-world"><span className="world-label">后来</span><div className="channel-cloud"><span>微信支付</span><span>支付宝</span><span>医保电子凭证</span><span>114</span><span>医院平台</span><span>其他银行</span></div><p>入口、支付与医院关系被持续分流</p></section>
+        <div className="erosion-visual">
+          <figure><SlideImage src={asset("sketch-entry-fragmentation.png")} alt="早期单一入口与后来多渠道分流、但运维成本仍然存在的简笔画" /></figure>
+          <div className="erosion-labels"><span><b>早期</b>患者 → 京医通 → 医院</span><span><b>后来</b>微信 · 支付宝 · 医保码 · 114 · 医院平台</span></div>
         </div>
-        <div className="cost-rail"><span>医院接口</span><span>客服</span><span>安全</span><span>政策适配</span><span>7×24 运维</span><strong>成本没有同步减少</strong></div>
+        <div className="cost-rail"><span>医院接口</span><span>客服</span><span>安全</span><span>政策适配</span><span>7×24 运维</span><strong>入口变多了，成本没有同步减少</strong></div>
       </div>
     ),
   },
@@ -889,15 +897,16 @@ const storySlides: Slide[] = [
     sources: [
       { title: "2016 年 114 运行补助预算报道", url: budget114Report },
       { title: "北京市财政局：统一预约挂号平台运行预算", url: budget114 },
+      { title: "中国城市报：114 与京医通预约量和补贴口径", url: chinaCityNews114 },
     ],
     content: (
       <div className="slide-pad payment-compare-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">同样对患者免费</p><h2>114 的一次成功预约，有人支付三元</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">同样对患者免费</p><h2>114 免费，但不是没人付钱</h2></header>
         <div className="payment-compare">
-          <section className="payment-card paid"><span className="payment-name">114</span><strong>3 元</strong><p>当时政府购买一次成功预约服务的价格</p><div className="payer">财政购买服务 → 北京联通运营</div></section>
-          <section className="payment-card unclear"><span className="payment-name">京医通</span><strong>？</strong><p>承担大量免费预约，却没有公开的同类按量采购</p><div className="payer">北京银行出资框架 → 怡合春天运营</div></section>
+          <section className="payment-card paid"><div className="payment-copy"><span className="payment-name">114</span><strong>3 元 / 次</strong><p>每成功预约一次，财政购买服务</p><div className="payer">财政购买服务 → 北京联通运营</div></div><figure className="payment-visual"><SlideImage src={asset("114-platform-official.jpg")} alt="北京市统一预约挂号平台官方页面" /></figure></section>
+          <section className="payment-card unclear"><div className="payment-copy"><span className="payment-name">京医通</span><strong>未见</strong><p>没有公开的同类按量补贴</p><div className="payer">北京银行出资框架 → 怡合春天运营</div></div><figure className="payment-visual jyt-payment-visual"><SlideImage src={asset("kiosk-card-selection.png")} alt="京医通院内自助机与卡入口" /></figure></section>
         </div>
-        <p className="payment-note">这 3 元不是患者额外支付的挂号费，而是公共服务的购买价格。</p>
+        <p className="payment-note">差别不在患者付不付费，而在平台背后有没有稳定的公共购买方。</p>
       </div>
     ),
   },
@@ -906,19 +915,19 @@ const storySlides: Slide[] = [
     section: "想拿到三元钱",
     label: "一次反事实估算",
     sources: [
-      { title: "知乎调查：谁能想到，京医通靠一人苦撑 7 年", url: zhihuFunding },
-      { title: "知乎调查：京医通停运背后的算盘", url: zhihuBank },
+      { title: "中国城市报：京医通约 3,500 万次预约 / 年", url: chinaCityNews114 },
+      { title: "媒体披露：运营费曾提出暂定 500 万元 / 月", url: sinaOperatingFee },
+      { title: "知乎调查：京医通长期付费争议", url: zhihuFunding },
     ],
     content: (
       <div className="slide-pad subsidy-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">媒体与运营方口径</p><h2>如果按 114 的标准，京医通能拿到多少？</h2></header>
-        <div className="subsidy-equation"><span>约 3,500 万次预约 / 年</span><b>×</b><span>3 元 / 次</span><b>=</b><strong>约 1.05 亿元</strong></div>
-        <div className="subsidy-truths">
-          <article><b>它是什么</b><p>用于理解付费缺口的反事实估算</p></article>
-          <article><b>它不是什么</b><p>不是政府承诺，也不是已经确认的欠款</p></article>
-          <article><b>为什么没落地</b><p>采购主体、平台产权、数据与硬件归属都更复杂</p></article>
+        <header className="slide-header compact-header"><p className="eyebrow">把两组媒体口径放到一起</p><h2>按同样口径，补贴足以覆盖运维，还可能盈利</h2></header>
+        <div className="subsidy-math">
+          <section><span>按 114 的购买标准</span><div><b>3,500 万次</b><i>×</i><b>3 元</b><i>=</i><strong>1.05 亿元 / 年</strong></div></section>
+          <section><span>运营方提出的服务费</span><div><b>500 万 / 月</b><i>×</i><b>12</b><i>=</i><strong>6,000 万元 / 年</strong></div></section>
         </div>
-        <p className="subsidy-footer">即便拿到这笔收入，是否必然盈利也无法确认；完整成本没有公开。</p>
+        <div className="subsidy-result"><span>理论差额</span><strong>约 4,500 万元 / 年</strong><p>如果京医通拿到与 114 同口径的按量购买，按这两组数字估算，不只可以补贴运维，还可能形成利润。</p></div>
+        <p className="subsidy-footer">这是媒体披露数字的对照估算，不是政府承诺，也不是经审计的利润表。</p>
       </div>
     ),
   },
@@ -956,7 +965,7 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad miniapp-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">这部分变化，我亲身经历过</p><h2>医院做小程序，不只是为了抢入口</h2></header>
+        <header className="slide-header compact-header"><p className="eyebrow">2020 年前后</p><h2>医院做小程序，不只是为了抢入口</h2></header>
         <div className="miniapp-layout">
           <div className="miniapp-services"><span>预约挂号</span><span>报告查询</span><span>候诊提醒</span><span>医保结算</span><span>视频复诊</span><span>电子处方</span><span>药品配送</span><span>随访</span></div>
           <figure className="miniapp-phone image-shell"><SlideImage src={asset("mini-program-guide.png")} alt="医院及京通小程序挂号指引" /></figure>
@@ -1037,14 +1046,12 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad layer-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">现在可以回答最初的问题</p><h2>同一个品牌下面，各层退出速度不同</h2></header>
-        <div className="generated-layer-visual image-shell" aria-label="京医通线上入口、院内系统与实体终端的分层结构">
-          <SlideImage src={asset("generated-system-layers.png")} alt="京医通三层系统结构示意图" />
-          <div className="generated-layer-label layer-label-online"><strong>线上预约</strong><span>2023 年下线</span></div>
-          <div className="generated-layer-label layer-label-system"><strong>账户、数据、医院接口</strong><span>按改造周期逐步迁移</span></div>
-          <div className="generated-layer-label layer-label-physical"><strong>机器与卡</strong><span>存量资产继续服务</span></div>
+        <header className="slide-header compact-header"><p className="eyebrow">线上下线之后</p><h2>同一个品牌下面，各层退出速度不同</h2></header>
+        <div className="layer-sketch" aria-label="京医通线上入口、院内系统与实体终端的退出顺序">
+          <figure><SlideImage src={asset("sketch-system-layers.png")} alt="线上入口关闭、接口迁移和实体终端继续使用的简笔画" /></figure>
+          <div className="layer-steps"><span><b>线上预约</b>2023 年下线</span><span><b>账户、数据、接口</b>随医院改造逐步迁移</span><span><b>机器与卡</b>存量资产继续服务</span></div>
         </div>
-        <p className="layer-conclusion">我看到的不是“还活着的京医通”，而是系统退出后仍在工作的组成部分。</p>
+        <p className="layer-conclusion">所以医院里留下的机器，不等于线上平台还在运行。</p>
       </div>
     ),
   },
@@ -1058,14 +1065,13 @@ const storySlides: Slide[] = [
     ],
     content: (
       <div className="slide-pad ledger-slide">
-        <header className="slide-header compact-header"><p className="eyebrow">不能把“政府”或“京医通”当成单一主体</p><h2>四方都参与了，但算的不是同一本账</h2></header>
-        <div className="generated-party-visual image-shell" aria-label="服务商、银行、医疗部门和监管部门围绕京医通形成的四方关系">
-          <SlideImage src={asset("generated-four-parties.png")} alt="京医通四方关系结构示意图" />
-          <div className="party-label party-service"><strong>服务商</strong><span>建设与运维</span></div>
-          <div className="party-label party-bank"><strong>银行</strong><span>资金与医疗金融</span></div>
-          <div className="party-label party-medical"><strong>医疗部门</strong><span>号源与现场流程</span></div>
-          <div className="party-label party-regulator"><strong>监管部门</strong><span>公平、合规与连续性</span></div>
-          <div className="party-center"><span>共同依赖</span><strong>京医通</strong></div>
+        <header className="slide-header compact-header"><p className="eyebrow">京医通不是一个单一主体</p><h2>四方都参与了，但算的不是同一本账</h2></header>
+        <div className="party-sketch" aria-label="服务商、银行、医疗部门和监管部门围绕京医通形成的四方关系">
+          <figure><SlideImage src={asset("sketch-four-parties.png")} alt="服务商、银行、医疗部门和监管部门围绕京医通的简笔画" /></figure>
+          <div className="party-label party-service"><strong>服务商</strong><span>建设、产品与运维成本</span></div>
+          <div className="party-label party-bank"><strong>银行</strong><span>投入、结算与医疗金融价值</span></div>
+          <div className="party-label party-medical"><strong>医疗部门</strong><span>号源、接口与现场流程</span></div>
+          <div className="party-label party-regulator"><strong>监管部门</strong><span>公平、合规与服务连续性</span></div>
         </div>
       </div>
     ),
@@ -1073,7 +1079,7 @@ const storySlides: Slide[] = [
   {
     id: "answer",
     section: "最后",
-    label: "我得到的答案",
+    label: "回到最初的问题",
     content: (
       <div className="answer-slide">
         <p className="eyebrow">我最初只想知道：为什么机器还在</p>
@@ -1143,7 +1149,10 @@ export default function Home() {
       onTouchEnd={(event) => {
         if (touchStart.current === null) return;
         const distance = (event.changedTouches[0]?.clientX ?? touchStart.current) - touchStart.current;
-        if (Math.abs(distance) > 48) distance < 0 ? next() : previous();
+        if (Math.abs(distance) > 48) {
+          if (distance < 0) next();
+          else previous();
+        }
         touchStart.current = null;
       }}
     >
