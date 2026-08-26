@@ -3,18 +3,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jingyitong-lifecycle.chinamjk06278456.chatgpt.site"),
-  title: "京医通",
-  description: "从一次普通就医经历出发，追问京医通为什么关停、机器为什么仍在。",
+  title: "我为什么还能在医院看到已经停运的京医通？",
+  description: "从一台仍在工作的京医通机器出发，追问一张卡、两套系统和一笔长期费用的来龙去脉。",
   openGraph: {
-    title: "京医通",
-    description: "从一次普通就医经历出发，追问京医通为什么关停、机器为什么仍在。",
+    title: "我为什么还能在医院看到已经停运的京医通？",
+    description: "从一台仍在工作的京医通机器出发，追问一张卡、两套系统和一笔长期费用的来龙去脉。",
     type: "website",
     images: [{ url: "/og.png", width: 1792, height: 1024, alt: "京医通" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "京医通",
-    description: "从一次普通就医经历出发，追问京医通为什么关停、机器为什么仍在。",
+    title: "我为什么还能在医院看到已经停运的京医通？",
+    description: "从一台仍在工作的京医通机器出发，追问一张卡、两套系统和一笔长期费用的来龙去脉。",
     images: ["/og.png"],
   },
 };
