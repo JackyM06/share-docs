@@ -91,8 +91,34 @@ actions tied to the current ChatGPT user. Leave public content anonymous.
 
 - `npm run dev`: start local development
 - `npm run build`: verify the vinext build output
+- `corepack pnpm@10.15.0 run build:kcdn`: build KCDN folder and single-file packages
 - `npm test`: build the starter and verify its rendered loading skeleton
 - `npm run db:generate`: generate Drizzle migrations after schema changes
+
+## KCDN Deployment
+
+Run:
+
+```bash
+corepack pnpm@10.15.0 run build:kcdn
+```
+
+The recommended upload artifact is the single self-contained file:
+
+```text
+dist/kcdn-single/jingyitong-slide.<content-hash>.html
+```
+
+Upload that file to a directory under the `doodle_static` KCDN project, for example
+`jingyitong/`. Its URL will follow this shape:
+
+```text
+https://p5-plat.wskwai.com/udata/pkg/doodle_static/jingyitong/jingyitong-slide.<content-hash>.html
+```
+
+The content hash changes when the slide changes, which avoids stale CDN caches and
+keeps the previous file available for rollback. `dist/kcdn/` is the multi-file
+fallback when the upload surface can preserve a complete directory tree.
 
 ## Learn More
 

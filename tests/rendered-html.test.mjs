@@ -32,6 +32,8 @@ test("server-renders the Jingyitong slide deck", async () => {
   assert.match(html, /我为什么还能在医院看到/);
   assert.match(html, /已经停运的京医通？/);
   assert.match(html, /医院内排列的京医通终端/);
+  assert.match(html, /马骏撑了七年的创业故事/);
+  assert.match(html, /01<!-- --> \/ <!-- -->19/);
   assert.doesNotMatch(html, /你还记得曾经的|周例会/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
